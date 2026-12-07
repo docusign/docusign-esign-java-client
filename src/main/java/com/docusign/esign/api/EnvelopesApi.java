@@ -5511,6 +5511,7 @@ public class EnvelopesApi {
   private String dpi = null;
   private String maxHeight = null;
   private String maxWidth = null;
+  private String preferSvg = null;
   private String showChanges = null;
   
  /**
@@ -5559,6 +5560,22 @@ public class EnvelopesApi {
   */
   public String getMaxWidth() {
     return this.maxWidth;
+  }
+  
+ /**
+  * setPreferSvg method.
+  */
+  public void setPreferSvg(String preferSvg) {
+    this.preferSvg = preferSvg;
+  }
+
+ /**
+  * getPreferSvg method.
+  *
+  * @return String
+  */
+  public String getPreferSvg() {
+    return this.preferSvg;
   }
   
  /**
@@ -5660,6 +5677,8 @@ public class EnvelopesApi {
       localVarQueryParams.addAll(apiClient.parameterToPair("max_height", options.maxHeight));
     }if (options != null) {
       localVarQueryParams.addAll(apiClient.parameterToPair("max_width", options.maxWidth));
+    }if (options != null) {
+      localVarQueryParams.addAll(apiClient.parameterToPair("prefer_svg", options.preferSvg));
     }if (options != null) {
       localVarQueryParams.addAll(apiClient.parameterToPair("show_changes", options.showChanges));
     }
@@ -7195,6 +7214,7 @@ public class EnvelopesApi {
   private String maxHeight = null;
   private String maxWidth = null;
   private String nocache = null;
+  private String preferSvg = null;
   private String showChanges = null;
   private String startPosition = null;
   
@@ -7276,6 +7296,22 @@ public class EnvelopesApi {
   */
   public String getNocache() {
     return this.nocache;
+  }
+  
+ /**
+  * setPreferSvg method.
+  */
+  public void setPreferSvg(String preferSvg) {
+    this.preferSvg = preferSvg;
+  }
+
+ /**
+  * getPreferSvg method.
+  *
+  * @return String
+  */
+  public String getPreferSvg() {
+    return this.preferSvg;
   }
   
  /**
@@ -7388,6 +7424,8 @@ public class EnvelopesApi {
       localVarQueryParams.addAll(apiClient.parameterToPair("max_width", options.maxWidth));
     }if (options != null) {
       localVarQueryParams.addAll(apiClient.parameterToPair("nocache", options.nocache));
+    }if (options != null) {
+      localVarQueryParams.addAll(apiClient.parameterToPair("prefer_svg", options.preferSvg));
     }if (options != null) {
       localVarQueryParams.addAll(apiClient.parameterToPair("show_changes", options.showChanges));
     }if (options != null) {

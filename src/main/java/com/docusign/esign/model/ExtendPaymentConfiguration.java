@@ -20,6 +20,9 @@ public class ExtendPaymentConfiguration implements Serializable {
   @JsonProperty("appId")
   private String appId = null;
 
+  @JsonProperty("billingMethod")
+  private String billingMethod = null;
+
   @JsonProperty("connectionInstanceId")
   private String connectionInstanceId = null;
 
@@ -47,6 +50,9 @@ public class ExtendPaymentConfiguration implements Serializable {
   @JsonProperty("tabRole")
   private String tabRole = null;
 
+  @JsonProperty("version")
+  private String version = null;
+
 
   /**
    * appId.
@@ -72,6 +78,33 @@ public class ExtendPaymentConfiguration implements Serializable {
    **/
   public void setAppId(String appId) {
     this.appId = appId;
+  }
+
+
+  /**
+   * billingMethod.
+   *
+   * @return ExtendPaymentConfiguration
+   **/
+  public ExtendPaymentConfiguration billingMethod(String billingMethod) {
+    this.billingMethod = billingMethod;
+    return this;
+  }
+
+  /**
+   * .
+   * @return billingMethod
+   **/
+  @Schema(description = "")
+  public String getBillingMethod() {
+    return billingMethod;
+  }
+
+  /**
+   * setBillingMethod.
+   **/
+  public void setBillingMethod(String billingMethod) {
+    this.billingMethod = billingMethod;
   }
 
 
@@ -345,6 +378,33 @@ public class ExtendPaymentConfiguration implements Serializable {
 
 
   /**
+   * version.
+   *
+   * @return ExtendPaymentConfiguration
+   **/
+  public ExtendPaymentConfiguration version(String version) {
+    this.version = version;
+    return this;
+  }
+
+  /**
+   * .
+   * @return version
+   **/
+  @Schema(description = "")
+  public String getVersion() {
+    return version;
+  }
+
+  /**
+   * setVersion.
+   **/
+  public void setVersion(String version) {
+    this.version = version;
+  }
+
+
+  /**
    * Compares objects.
    *
    * @return true or false depending on comparison result.
@@ -359,6 +419,7 @@ public class ExtendPaymentConfiguration implements Serializable {
     }
     ExtendPaymentConfiguration extendPaymentConfiguration = (ExtendPaymentConfiguration) o;
     return Objects.equals(this.appId, extendPaymentConfiguration.appId) &&
+        Objects.equals(this.billingMethod, extendPaymentConfiguration.billingMethod) &&
         Objects.equals(this.connectionInstanceId, extendPaymentConfiguration.connectionInstanceId) &&
         Objects.equals(this.currency, extendPaymentConfiguration.currency) &&
         Objects.equals(this.durationEnd, extendPaymentConfiguration.durationEnd) &&
@@ -367,7 +428,8 @@ public class ExtendPaymentConfiguration implements Serializable {
         Objects.equals(this.paymentDueDays, extendPaymentConfiguration.paymentDueDays) &&
         Objects.equals(this.paymentMethods, extendPaymentConfiguration.paymentMethods) &&
         Objects.equals(this.paymentMode, extendPaymentConfiguration.paymentMode) &&
-        Objects.equals(this.tabRole, extendPaymentConfiguration.tabRole);
+        Objects.equals(this.tabRole, extendPaymentConfiguration.tabRole) &&
+        Objects.equals(this.version, extendPaymentConfiguration.version);
   }
 
   /**
@@ -375,7 +437,7 @@ public class ExtendPaymentConfiguration implements Serializable {
    */
   @Override
   public int hashCode() {
-    return Objects.hash(appId, connectionInstanceId, currency, durationEnd, durationStart, lineItems, paymentDueDays, paymentMethods, paymentMode, tabRole);
+    return Objects.hash(appId, billingMethod, connectionInstanceId, currency, durationEnd, durationStart, lineItems, paymentDueDays, paymentMethods, paymentMode, tabRole, version);
   }
 
 
@@ -388,6 +450,7 @@ public class ExtendPaymentConfiguration implements Serializable {
     sb.append("class ExtendPaymentConfiguration {\n");
     
     sb.append("    appId: ").append(toIndentedString(appId)).append("\n");
+    sb.append("    billingMethod: ").append(toIndentedString(billingMethod)).append("\n");
     sb.append("    connectionInstanceId: ").append(toIndentedString(connectionInstanceId)).append("\n");
     sb.append("    currency: ").append(toIndentedString(currency)).append("\n");
     sb.append("    durationEnd: ").append(toIndentedString(durationEnd)).append("\n");
@@ -397,6 +460,7 @@ public class ExtendPaymentConfiguration implements Serializable {
     sb.append("    paymentMethods: ").append(toIndentedString(paymentMethods)).append("\n");
     sb.append("    paymentMode: ").append(toIndentedString(paymentMode)).append("\n");
     sb.append("    tabRole: ").append(toIndentedString(tabRole)).append("\n");
+    sb.append("    version: ").append(toIndentedString(version)).append("\n");
     sb.append("}");
     return sb.toString();
   }

@@ -22,6 +22,9 @@ public class ExtendPaymentLineItem implements Serializable {
   @JsonProperty("description")
   private String description = null;
 
+  @JsonProperty("mode")
+  private String mode = null;
+
   @JsonProperty("name")
   private String name = null;
 
@@ -92,6 +95,33 @@ public class ExtendPaymentLineItem implements Serializable {
    **/
   public void setDescription(String description) {
     this.description = description;
+  }
+
+
+  /**
+   * mode.
+   *
+   * @return ExtendPaymentLineItem
+   **/
+  public ExtendPaymentLineItem mode(String mode) {
+    this.mode = mode;
+    return this;
+  }
+
+  /**
+   * .
+   * @return mode
+   **/
+  @Schema(description = "")
+  public String getMode() {
+    return mode;
+  }
+
+  /**
+   * setMode.
+   **/
+  public void setMode(String mode) {
+    this.mode = mode;
   }
 
 
@@ -273,6 +303,7 @@ public class ExtendPaymentLineItem implements Serializable {
     ExtendPaymentLineItem extendPaymentLineItem = (ExtendPaymentLineItem) o;
     return Objects.equals(this.amountReference, extendPaymentLineItem.amountReference) &&
         Objects.equals(this.description, extendPaymentLineItem.description) &&
+        Objects.equals(this.mode, extendPaymentLineItem.mode) &&
         Objects.equals(this.name, extendPaymentLineItem.name) &&
         Objects.equals(this.priceId, extendPaymentLineItem.priceId) &&
         Objects.equals(this.productId, extendPaymentLineItem.productId) &&
@@ -286,7 +317,7 @@ public class ExtendPaymentLineItem implements Serializable {
    */
   @Override
   public int hashCode() {
-    return Objects.hash(amountReference, description, name, priceId, productId, quantity, type, unitAmount);
+    return Objects.hash(amountReference, description, mode, name, priceId, productId, quantity, type, unitAmount);
   }
 
 
@@ -300,6 +331,7 @@ public class ExtendPaymentLineItem implements Serializable {
     
     sb.append("    amountReference: ").append(toIndentedString(amountReference)).append("\n");
     sb.append("    description: ").append(toIndentedString(description)).append("\n");
+    sb.append("    mode: ").append(toIndentedString(mode)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    priceId: ").append(toIndentedString(priceId)).append("\n");
     sb.append("    productId: ").append(toIndentedString(productId)).append("\n");

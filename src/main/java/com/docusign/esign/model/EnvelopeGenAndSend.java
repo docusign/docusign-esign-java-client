@@ -152,14 +152,14 @@ public class EnvelopeGenAndSend implements Serializable {
   @JsonProperty("envelopeAttachments")
   private java.util.List<Attachment> envelopeAttachments = null;
 
-  @JsonProperty("envelopeClassification")
-  private String envelopeClassification = null;
-
   @JsonProperty("envelopeCustomMetadata")
   private EnvelopeCustomMetadata envelopeCustomMetadata = null;
 
   @JsonProperty("envelopeDocuments")
   private java.util.List<EnvelopeDocument> envelopeDocuments = null;
+
+  @JsonProperty("envelopeFeatures")
+  private java.util.List<String> envelopeFeatures = null;
 
   @JsonProperty("envelopeId")
   private String envelopeId = null;
@@ -1439,33 +1439,6 @@ public class EnvelopeGenAndSend implements Serializable {
 
 
   /**
-   * envelopeClassification.
-   *
-   * @return EnvelopeGenAndSend
-   **/
-  public EnvelopeGenAndSend envelopeClassification(String envelopeClassification) {
-    this.envelopeClassification = envelopeClassification;
-    return this;
-  }
-
-  /**
-   * .
-   * @return envelopeClassification
-   **/
-  @Schema(description = "")
-  public String getEnvelopeClassification() {
-    return envelopeClassification;
-  }
-
-  /**
-   * setEnvelopeClassification.
-   **/
-  public void setEnvelopeClassification(String envelopeClassification) {
-    this.envelopeClassification = envelopeClassification;
-  }
-
-
-  /**
    * envelopeCustomMetadata.
    *
    * @return EnvelopeGenAndSend
@@ -1529,6 +1502,46 @@ public class EnvelopeGenAndSend implements Serializable {
    **/
   public void setEnvelopeDocuments(java.util.List<EnvelopeDocument> envelopeDocuments) {
     this.envelopeDocuments = envelopeDocuments;
+  }
+
+
+  /**
+   * envelopeFeatures.
+   *
+   * @return EnvelopeGenAndSend
+   **/
+  public EnvelopeGenAndSend envelopeFeatures(java.util.List<String> envelopeFeatures) {
+    this.envelopeFeatures = envelopeFeatures;
+    return this;
+  }
+  
+  /**
+   * addEnvelopeFeaturesItem.
+   *
+   * @return EnvelopeGenAndSend
+   **/
+  public EnvelopeGenAndSend addEnvelopeFeaturesItem(String envelopeFeaturesItem) {
+    if (this.envelopeFeatures == null) {
+      this.envelopeFeatures = new java.util.ArrayList<>();
+    }
+    this.envelopeFeatures.add(envelopeFeaturesItem);
+    return this;
+  }
+
+  /**
+   * .
+   * @return envelopeFeatures
+   **/
+  @Schema(description = "")
+  public java.util.List<String> getEnvelopeFeatures() {
+    return envelopeFeatures;
+  }
+
+  /**
+   * setEnvelopeFeatures.
+   **/
+  public void setEnvelopeFeatures(java.util.List<String> envelopeFeatures) {
+    this.envelopeFeatures = envelopeFeatures;
   }
 
 
@@ -3176,9 +3189,9 @@ public class EnvelopeGenAndSend implements Serializable {
         Objects.equals(this.enableWetSign, envelopeGenAndSend.enableWetSign) &&
         Objects.equals(this.enforceSignerVisibility, envelopeGenAndSend.enforceSignerVisibility) &&
         Objects.equals(this.envelopeAttachments, envelopeGenAndSend.envelopeAttachments) &&
-        Objects.equals(this.envelopeClassification, envelopeGenAndSend.envelopeClassification) &&
         Objects.equals(this.envelopeCustomMetadata, envelopeGenAndSend.envelopeCustomMetadata) &&
         Objects.equals(this.envelopeDocuments, envelopeGenAndSend.envelopeDocuments) &&
+        Objects.equals(this.envelopeFeatures, envelopeGenAndSend.envelopeFeatures) &&
         Objects.equals(this.envelopeId, envelopeGenAndSend.envelopeId) &&
         Objects.equals(this.envelopeIdStamping, envelopeGenAndSend.envelopeIdStamping) &&
         Objects.equals(this.envelopeLocation, envelopeGenAndSend.envelopeLocation) &&
@@ -3243,7 +3256,7 @@ public class EnvelopeGenAndSend implements Serializable {
    */
   @Override
   public int hashCode() {
-    return Objects.hash(accessControlListBase64, accessibility, allowComments, allowMarkup, allowReassign, allowRecipientRecursion, allowViewHistory, anySigner, archiveAction, asynchronous, attachments, attachmentsUri, authoritativeCopy, authoritativeCopyDefault, autoNavigation, brandId, brandLock, burnDefaultTabData, certificateUri, completedDateTime, compositeTemplates, copyRecipientData, createdDateTime, customFields, customFieldsUri, declinedDateTime, deletedDateTime, deliveredDateTime, disableResponsiveDocument, documentBase64, documents, documentsCombinedUri, documentsUri, emailBlurb, emailSettings, emailSubject, enableWetSign, enforceSignerVisibility, envelopeAttachments, envelopeClassification, envelopeCustomMetadata, envelopeDocuments, envelopeId, envelopeIdStamping, envelopeLocation, envelopeMetadata, envelopeUri, eventNotification, eventNotifications, expireAfter, expireDateTime, expireEnabled, externalEnvelopeId, folders, generateDataSource, generateProperties, generateSchemaId, hasComments, hasFormDataChanged, hasWavFile, holder, imageHandling, initialSentDateTime, is21CFRPart11, isDynamicEnvelope, isSignatureProviderEnvelope, isTicketRelatedEnvelope, lastModifiedDateTime, location, lockInformation, messageLock, notification, notificationUri, password, powerForm, purgeCompletedDate, purgeRequestDate, purgeState, recipients, recipientsLock, recipientsUri, recipientViewRequest, saveDocumentsToArchive, sender, sentDateTime, signerCanSignOnMobile, signingLocation, status, statusChangedDateTime, templateId, templateRoles, templatesUri, transactionId, useDisclosure, uSigState, voidedDateTime, voidedReason, watermarkLanguage, workflow);
+    return Objects.hash(accessControlListBase64, accessibility, allowComments, allowMarkup, allowReassign, allowRecipientRecursion, allowViewHistory, anySigner, archiveAction, asynchronous, attachments, attachmentsUri, authoritativeCopy, authoritativeCopyDefault, autoNavigation, brandId, brandLock, burnDefaultTabData, certificateUri, completedDateTime, compositeTemplates, copyRecipientData, createdDateTime, customFields, customFieldsUri, declinedDateTime, deletedDateTime, deliveredDateTime, disableResponsiveDocument, documentBase64, documents, documentsCombinedUri, documentsUri, emailBlurb, emailSettings, emailSubject, enableWetSign, enforceSignerVisibility, envelopeAttachments, envelopeCustomMetadata, envelopeDocuments, envelopeFeatures, envelopeId, envelopeIdStamping, envelopeLocation, envelopeMetadata, envelopeUri, eventNotification, eventNotifications, expireAfter, expireDateTime, expireEnabled, externalEnvelopeId, folders, generateDataSource, generateProperties, generateSchemaId, hasComments, hasFormDataChanged, hasWavFile, holder, imageHandling, initialSentDateTime, is21CFRPart11, isDynamicEnvelope, isSignatureProviderEnvelope, isTicketRelatedEnvelope, lastModifiedDateTime, location, lockInformation, messageLock, notification, notificationUri, password, powerForm, purgeCompletedDate, purgeRequestDate, purgeState, recipients, recipientsLock, recipientsUri, recipientViewRequest, saveDocumentsToArchive, sender, sentDateTime, signerCanSignOnMobile, signingLocation, status, statusChangedDateTime, templateId, templateRoles, templatesUri, transactionId, useDisclosure, uSigState, voidedDateTime, voidedReason, watermarkLanguage, workflow);
   }
 
 
@@ -3294,9 +3307,9 @@ public class EnvelopeGenAndSend implements Serializable {
     sb.append("    enableWetSign: ").append(toIndentedString(enableWetSign)).append("\n");
     sb.append("    enforceSignerVisibility: ").append(toIndentedString(enforceSignerVisibility)).append("\n");
     sb.append("    envelopeAttachments: ").append(toIndentedString(envelopeAttachments)).append("\n");
-    sb.append("    envelopeClassification: ").append(toIndentedString(envelopeClassification)).append("\n");
     sb.append("    envelopeCustomMetadata: ").append(toIndentedString(envelopeCustomMetadata)).append("\n");
     sb.append("    envelopeDocuments: ").append(toIndentedString(envelopeDocuments)).append("\n");
+    sb.append("    envelopeFeatures: ").append(toIndentedString(envelopeFeatures)).append("\n");
     sb.append("    envelopeId: ").append(toIndentedString(envelopeId)).append("\n");
     sb.append("    envelopeIdStamping: ").append(toIndentedString(envelopeIdStamping)).append("\n");
     sb.append("    envelopeLocation: ").append(toIndentedString(envelopeLocation)).append("\n");

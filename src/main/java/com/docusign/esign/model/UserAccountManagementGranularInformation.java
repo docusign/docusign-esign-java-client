@@ -96,11 +96,17 @@ public class UserAccountManagementGranularInformation implements Serializable {
   @JsonProperty("canManageUsersMetadata")
   private SettingsMetadata canManageUsersMetadata = null;
 
-  @JsonProperty("canViewOnlyAccountAdminPages")
-  private String canViewOnlyAccountAdminPages = null;
+  @JsonProperty("canResetPasswords")
+  private String canResetPasswords = null;
 
-  @JsonProperty("canViewOnlyAccountAdminPagesMetadata")
-  private SettingsMetadata canViewOnlyAccountAdminPagesMetadata = null;
+  @JsonProperty("canResetPasswordsMetadata")
+  private SettingsMetadata canResetPasswordsMetadata = null;
+
+  @JsonProperty("canViewAllAdminData")
+  private String canViewAllAdminData = null;
+
+  @JsonProperty("canViewAllAdminDataMetadata")
+  private SettingsMetadata canViewAllAdminDataMetadata = null;
 
   @JsonProperty("canViewUsers")
   private String canViewUsers = null;
@@ -809,56 +815,110 @@ public class UserAccountManagementGranularInformation implements Serializable {
 
 
   /**
-   * canViewOnlyAccountAdminPages.
+   * canResetPasswords.
    *
    * @return UserAccountManagementGranularInformation
    **/
-  public UserAccountManagementGranularInformation canViewOnlyAccountAdminPages(String canViewOnlyAccountAdminPages) {
-    this.canViewOnlyAccountAdminPages = canViewOnlyAccountAdminPages;
+  public UserAccountManagementGranularInformation canResetPasswords(String canResetPasswords) {
+    this.canResetPasswords = canResetPasswords;
     return this;
   }
 
   /**
    * .
-   * @return canViewOnlyAccountAdminPages
+   * @return canResetPasswords
    **/
   @Schema(description = "")
-  public String getCanViewOnlyAccountAdminPages() {
-    return canViewOnlyAccountAdminPages;
+  public String getCanResetPasswords() {
+    return canResetPasswords;
   }
 
   /**
-   * setCanViewOnlyAccountAdminPages.
+   * setCanResetPasswords.
    **/
-  public void setCanViewOnlyAccountAdminPages(String canViewOnlyAccountAdminPages) {
-    this.canViewOnlyAccountAdminPages = canViewOnlyAccountAdminPages;
+  public void setCanResetPasswords(String canResetPasswords) {
+    this.canResetPasswords = canResetPasswords;
   }
 
 
   /**
-   * canViewOnlyAccountAdminPagesMetadata.
+   * canResetPasswordsMetadata.
    *
    * @return UserAccountManagementGranularInformation
    **/
-  public UserAccountManagementGranularInformation canViewOnlyAccountAdminPagesMetadata(SettingsMetadata canViewOnlyAccountAdminPagesMetadata) {
-    this.canViewOnlyAccountAdminPagesMetadata = canViewOnlyAccountAdminPagesMetadata;
+  public UserAccountManagementGranularInformation canResetPasswordsMetadata(SettingsMetadata canResetPasswordsMetadata) {
+    this.canResetPasswordsMetadata = canResetPasswordsMetadata;
     return this;
   }
 
   /**
    * .
-   * @return canViewOnlyAccountAdminPagesMetadata
+   * @return canResetPasswordsMetadata
    **/
   @Schema(description = "")
-  public SettingsMetadata getCanViewOnlyAccountAdminPagesMetadata() {
-    return canViewOnlyAccountAdminPagesMetadata;
+  public SettingsMetadata getCanResetPasswordsMetadata() {
+    return canResetPasswordsMetadata;
   }
 
   /**
-   * setCanViewOnlyAccountAdminPagesMetadata.
+   * setCanResetPasswordsMetadata.
    **/
-  public void setCanViewOnlyAccountAdminPagesMetadata(SettingsMetadata canViewOnlyAccountAdminPagesMetadata) {
-    this.canViewOnlyAccountAdminPagesMetadata = canViewOnlyAccountAdminPagesMetadata;
+  public void setCanResetPasswordsMetadata(SettingsMetadata canResetPasswordsMetadata) {
+    this.canResetPasswordsMetadata = canResetPasswordsMetadata;
+  }
+
+
+  /**
+   * canViewAllAdminData.
+   *
+   * @return UserAccountManagementGranularInformation
+   **/
+  public UserAccountManagementGranularInformation canViewAllAdminData(String canViewAllAdminData) {
+    this.canViewAllAdminData = canViewAllAdminData;
+    return this;
+  }
+
+  /**
+   * .
+   * @return canViewAllAdminData
+   **/
+  @Schema(description = "")
+  public String getCanViewAllAdminData() {
+    return canViewAllAdminData;
+  }
+
+  /**
+   * setCanViewAllAdminData.
+   **/
+  public void setCanViewAllAdminData(String canViewAllAdminData) {
+    this.canViewAllAdminData = canViewAllAdminData;
+  }
+
+
+  /**
+   * canViewAllAdminDataMetadata.
+   *
+   * @return UserAccountManagementGranularInformation
+   **/
+  public UserAccountManagementGranularInformation canViewAllAdminDataMetadata(SettingsMetadata canViewAllAdminDataMetadata) {
+    this.canViewAllAdminDataMetadata = canViewAllAdminDataMetadata;
+    return this;
+  }
+
+  /**
+   * .
+   * @return canViewAllAdminDataMetadata
+   **/
+  @Schema(description = "")
+  public SettingsMetadata getCanViewAllAdminDataMetadata() {
+    return canViewAllAdminDataMetadata;
+  }
+
+  /**
+   * setCanViewAllAdminDataMetadata.
+   **/
+  public void setCanViewAllAdminDataMetadata(SettingsMetadata canViewAllAdminDataMetadata) {
+    this.canViewAllAdminDataMetadata = canViewAllAdminDataMetadata;
   }
 
 
@@ -929,8 +989,10 @@ public class UserAccountManagementGranularInformation implements Serializable {
         Objects.equals(this.canManageStampsMetadata, userAccountManagementGranularInformation.canManageStampsMetadata) &&
         Objects.equals(this.canManageUsers, userAccountManagementGranularInformation.canManageUsers) &&
         Objects.equals(this.canManageUsersMetadata, userAccountManagementGranularInformation.canManageUsersMetadata) &&
-        Objects.equals(this.canViewOnlyAccountAdminPages, userAccountManagementGranularInformation.canViewOnlyAccountAdminPages) &&
-        Objects.equals(this.canViewOnlyAccountAdminPagesMetadata, userAccountManagementGranularInformation.canViewOnlyAccountAdminPagesMetadata) &&
+        Objects.equals(this.canResetPasswords, userAccountManagementGranularInformation.canResetPasswords) &&
+        Objects.equals(this.canResetPasswordsMetadata, userAccountManagementGranularInformation.canResetPasswordsMetadata) &&
+        Objects.equals(this.canViewAllAdminData, userAccountManagementGranularInformation.canViewAllAdminData) &&
+        Objects.equals(this.canViewAllAdminDataMetadata, userAccountManagementGranularInformation.canViewAllAdminDataMetadata) &&
         Objects.equals(this.canViewUsers, userAccountManagementGranularInformation.canViewUsers);
   }
 
@@ -939,7 +1001,7 @@ public class UserAccountManagementGranularInformation implements Serializable {
    */
   @Override
   public int hashCode() {
-    return Objects.hash(canManageAccountSecuritySettings, canManageAccountSecuritySettingsMetadata, canManageAccountSettings, canManageAccountSettingsMetadata, canManageAdmins, canManageAdminsMetadata, canManageConnect, canManageConnectMetadata, canManageDocumentRetention, canManageDocumentRetentionMetadata, canManageEnvelopeTransfer, canManageEnvelopeTransferMetadata, canManageGroupsButNotUsers, canManageGroupsButNotUsersMetadata, canManageJointAgreements, canManageJointAgreementsMetadata, canManageReporting, canManageReportingMetadata, canManageSharing, canManageSharingMetadata, canManageSigningGroups, canManageSigningGroupsMetadata, canManageStamps, canManageStampsMetadata, canManageUsers, canManageUsersMetadata, canViewOnlyAccountAdminPages, canViewOnlyAccountAdminPagesMetadata, canViewUsers);
+    return Objects.hash(canManageAccountSecuritySettings, canManageAccountSecuritySettingsMetadata, canManageAccountSettings, canManageAccountSettingsMetadata, canManageAdmins, canManageAdminsMetadata, canManageConnect, canManageConnectMetadata, canManageDocumentRetention, canManageDocumentRetentionMetadata, canManageEnvelopeTransfer, canManageEnvelopeTransferMetadata, canManageGroupsButNotUsers, canManageGroupsButNotUsersMetadata, canManageJointAgreements, canManageJointAgreementsMetadata, canManageReporting, canManageReportingMetadata, canManageSharing, canManageSharingMetadata, canManageSigningGroups, canManageSigningGroupsMetadata, canManageStamps, canManageStampsMetadata, canManageUsers, canManageUsersMetadata, canResetPasswords, canResetPasswordsMetadata, canViewAllAdminData, canViewAllAdminDataMetadata, canViewUsers);
   }
 
 
@@ -977,8 +1039,10 @@ public class UserAccountManagementGranularInformation implements Serializable {
     sb.append("    canManageStampsMetadata: ").append(toIndentedString(canManageStampsMetadata)).append("\n");
     sb.append("    canManageUsers: ").append(toIndentedString(canManageUsers)).append("\n");
     sb.append("    canManageUsersMetadata: ").append(toIndentedString(canManageUsersMetadata)).append("\n");
-    sb.append("    canViewOnlyAccountAdminPages: ").append(toIndentedString(canViewOnlyAccountAdminPages)).append("\n");
-    sb.append("    canViewOnlyAccountAdminPagesMetadata: ").append(toIndentedString(canViewOnlyAccountAdminPagesMetadata)).append("\n");
+    sb.append("    canResetPasswords: ").append(toIndentedString(canResetPasswords)).append("\n");
+    sb.append("    canResetPasswordsMetadata: ").append(toIndentedString(canResetPasswordsMetadata)).append("\n");
+    sb.append("    canViewAllAdminData: ").append(toIndentedString(canViewAllAdminData)).append("\n");
+    sb.append("    canViewAllAdminDataMetadata: ").append(toIndentedString(canViewAllAdminDataMetadata)).append("\n");
     sb.append("    canViewUsers: ").append(toIndentedString(canViewUsers)).append("\n");
     sb.append("}");
     return sb.toString();

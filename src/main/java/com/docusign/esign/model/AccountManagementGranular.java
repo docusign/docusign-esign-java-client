@@ -95,11 +95,20 @@ public class AccountManagementGranular implements Serializable {
   @JsonProperty("allowManageUsersMetadata")
   private SettingsMetadata allowManageUsersMetadata = null;
 
+  @JsonProperty("allowResetPasswords")
+  private String allowResetPasswords = null;
+
+  @JsonProperty("allowResetPasswordsMetadata")
+  private SettingsMetadata allowResetPasswordsMetadata = null;
+
+  @JsonProperty("allowViewAllAdminData")
+  private String allowViewAllAdminData = null;
+
+  @JsonProperty("allowViewAllAdminDataMetadata")
+  private SettingsMetadata allowViewAllAdminDataMetadata = null;
+
   @JsonProperty("allowViewUsers")
   private String allowViewUsers = null;
-
-  @JsonProperty("viewOnlyAccountAdminPages")
-  private String viewOnlyAccountAdminPages = null;
 
 
   /**
@@ -805,6 +814,114 @@ public class AccountManagementGranular implements Serializable {
 
 
   /**
+   * allowResetPasswords.
+   *
+   * @return AccountManagementGranular
+   **/
+  public AccountManagementGranular allowResetPasswords(String allowResetPasswords) {
+    this.allowResetPasswords = allowResetPasswords;
+    return this;
+  }
+
+  /**
+   * .
+   * @return allowResetPasswords
+   **/
+  @Schema(description = "")
+  public String getAllowResetPasswords() {
+    return allowResetPasswords;
+  }
+
+  /**
+   * setAllowResetPasswords.
+   **/
+  public void setAllowResetPasswords(String allowResetPasswords) {
+    this.allowResetPasswords = allowResetPasswords;
+  }
+
+
+  /**
+   * allowResetPasswordsMetadata.
+   *
+   * @return AccountManagementGranular
+   **/
+  public AccountManagementGranular allowResetPasswordsMetadata(SettingsMetadata allowResetPasswordsMetadata) {
+    this.allowResetPasswordsMetadata = allowResetPasswordsMetadata;
+    return this;
+  }
+
+  /**
+   * .
+   * @return allowResetPasswordsMetadata
+   **/
+  @Schema(description = "")
+  public SettingsMetadata getAllowResetPasswordsMetadata() {
+    return allowResetPasswordsMetadata;
+  }
+
+  /**
+   * setAllowResetPasswordsMetadata.
+   **/
+  public void setAllowResetPasswordsMetadata(SettingsMetadata allowResetPasswordsMetadata) {
+    this.allowResetPasswordsMetadata = allowResetPasswordsMetadata;
+  }
+
+
+  /**
+   * allowViewAllAdminData.
+   *
+   * @return AccountManagementGranular
+   **/
+  public AccountManagementGranular allowViewAllAdminData(String allowViewAllAdminData) {
+    this.allowViewAllAdminData = allowViewAllAdminData;
+    return this;
+  }
+
+  /**
+   * .
+   * @return allowViewAllAdminData
+   **/
+  @Schema(description = "")
+  public String getAllowViewAllAdminData() {
+    return allowViewAllAdminData;
+  }
+
+  /**
+   * setAllowViewAllAdminData.
+   **/
+  public void setAllowViewAllAdminData(String allowViewAllAdminData) {
+    this.allowViewAllAdminData = allowViewAllAdminData;
+  }
+
+
+  /**
+   * allowViewAllAdminDataMetadata.
+   *
+   * @return AccountManagementGranular
+   **/
+  public AccountManagementGranular allowViewAllAdminDataMetadata(SettingsMetadata allowViewAllAdminDataMetadata) {
+    this.allowViewAllAdminDataMetadata = allowViewAllAdminDataMetadata;
+    return this;
+  }
+
+  /**
+   * .
+   * @return allowViewAllAdminDataMetadata
+   **/
+  @Schema(description = "")
+  public SettingsMetadata getAllowViewAllAdminDataMetadata() {
+    return allowViewAllAdminDataMetadata;
+  }
+
+  /**
+   * setAllowViewAllAdminDataMetadata.
+   **/
+  public void setAllowViewAllAdminDataMetadata(SettingsMetadata allowViewAllAdminDataMetadata) {
+    this.allowViewAllAdminDataMetadata = allowViewAllAdminDataMetadata;
+  }
+
+
+  /**
    * allowViewUsers.
    *
    * @return AccountManagementGranular
@@ -828,33 +945,6 @@ public class AccountManagementGranular implements Serializable {
    **/
   public void setAllowViewUsers(String allowViewUsers) {
     this.allowViewUsers = allowViewUsers;
-  }
-
-
-  /**
-   * viewOnlyAccountAdminPages.
-   *
-   * @return AccountManagementGranular
-   **/
-  public AccountManagementGranular viewOnlyAccountAdminPages(String viewOnlyAccountAdminPages) {
-    this.viewOnlyAccountAdminPages = viewOnlyAccountAdminPages;
-    return this;
-  }
-
-  /**
-   * .
-   * @return viewOnlyAccountAdminPages
-   **/
-  @Schema(description = "")
-  public String getViewOnlyAccountAdminPages() {
-    return viewOnlyAccountAdminPages;
-  }
-
-  /**
-   * setViewOnlyAccountAdminPages.
-   **/
-  public void setViewOnlyAccountAdminPages(String viewOnlyAccountAdminPages) {
-    this.viewOnlyAccountAdminPages = viewOnlyAccountAdminPages;
   }
 
 
@@ -898,8 +988,11 @@ public class AccountManagementGranular implements Serializable {
         Objects.equals(this.allowManageStampsMetadata, accountManagementGranular.allowManageStampsMetadata) &&
         Objects.equals(this.allowManageUsers, accountManagementGranular.allowManageUsers) &&
         Objects.equals(this.allowManageUsersMetadata, accountManagementGranular.allowManageUsersMetadata) &&
-        Objects.equals(this.allowViewUsers, accountManagementGranular.allowViewUsers) &&
-        Objects.equals(this.viewOnlyAccountAdminPages, accountManagementGranular.viewOnlyAccountAdminPages);
+        Objects.equals(this.allowResetPasswords, accountManagementGranular.allowResetPasswords) &&
+        Objects.equals(this.allowResetPasswordsMetadata, accountManagementGranular.allowResetPasswordsMetadata) &&
+        Objects.equals(this.allowViewAllAdminData, accountManagementGranular.allowViewAllAdminData) &&
+        Objects.equals(this.allowViewAllAdminDataMetadata, accountManagementGranular.allowViewAllAdminDataMetadata) &&
+        Objects.equals(this.allowViewUsers, accountManagementGranular.allowViewUsers);
   }
 
   /**
@@ -907,7 +1000,7 @@ public class AccountManagementGranular implements Serializable {
    */
   @Override
   public int hashCode() {
-    return Objects.hash(allowManageAccountSecuritySettings, allowManageAccountSecuritySettingsMetadata, allowManageAccountSettings, allowManageAccountSettingsMetadata, allowManageAdmins, allowManageAdminsMetadata, allowManageConnect, allowManageConnectMetadata, allowManageDocumentRetention, allowManageDocumentRetentionMetadata, allowManageEnvelopeTransfer, allowManageEnvelopeTransferMetadata, allowManageGroupsButNotUsers, allowManageGroupsButNotUsersMetadata, allowManageJointAgreements, allowManageJointAgreementsMetadata, allowManageReporting, allowManageReportingMetadata, allowManageSharing, allowManageSharingMetadata, allowManageSigningGroups, allowManageSigningGroupsMetadata, allowManageStamps, allowManageStampsMetadata, allowManageUsers, allowManageUsersMetadata, allowViewUsers, viewOnlyAccountAdminPages);
+    return Objects.hash(allowManageAccountSecuritySettings, allowManageAccountSecuritySettingsMetadata, allowManageAccountSettings, allowManageAccountSettingsMetadata, allowManageAdmins, allowManageAdminsMetadata, allowManageConnect, allowManageConnectMetadata, allowManageDocumentRetention, allowManageDocumentRetentionMetadata, allowManageEnvelopeTransfer, allowManageEnvelopeTransferMetadata, allowManageGroupsButNotUsers, allowManageGroupsButNotUsersMetadata, allowManageJointAgreements, allowManageJointAgreementsMetadata, allowManageReporting, allowManageReportingMetadata, allowManageSharing, allowManageSharingMetadata, allowManageSigningGroups, allowManageSigningGroupsMetadata, allowManageStamps, allowManageStampsMetadata, allowManageUsers, allowManageUsersMetadata, allowResetPasswords, allowResetPasswordsMetadata, allowViewAllAdminData, allowViewAllAdminDataMetadata, allowViewUsers);
   }
 
 
@@ -945,8 +1038,11 @@ public class AccountManagementGranular implements Serializable {
     sb.append("    allowManageStampsMetadata: ").append(toIndentedString(allowManageStampsMetadata)).append("\n");
     sb.append("    allowManageUsers: ").append(toIndentedString(allowManageUsers)).append("\n");
     sb.append("    allowManageUsersMetadata: ").append(toIndentedString(allowManageUsersMetadata)).append("\n");
+    sb.append("    allowResetPasswords: ").append(toIndentedString(allowResetPasswords)).append("\n");
+    sb.append("    allowResetPasswordsMetadata: ").append(toIndentedString(allowResetPasswordsMetadata)).append("\n");
+    sb.append("    allowViewAllAdminData: ").append(toIndentedString(allowViewAllAdminData)).append("\n");
+    sb.append("    allowViewAllAdminDataMetadata: ").append(toIndentedString(allowViewAllAdminDataMetadata)).append("\n");
     sb.append("    allowViewUsers: ").append(toIndentedString(allowViewUsers)).append("\n");
-    sb.append("    viewOnlyAccountAdminPages: ").append(toIndentedString(viewOnlyAccountAdminPages)).append("\n");
     sb.append("}");
     return sb.toString();
   }

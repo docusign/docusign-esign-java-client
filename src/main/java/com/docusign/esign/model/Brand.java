@@ -73,7 +73,7 @@ public class Brand implements Serializable {
   private BrandLogos logos = null;
 
   @JsonProperty("organizationBrandLogo")
-  private String organizationBrandLogo = null;
+  private byte[] organizationBrandLogo = null;
 
   @JsonProperty("resources")
   private BrandResourceUrls resources = null;
@@ -581,7 +581,7 @@ public class Brand implements Serializable {
    *
    * @return Brand
    **/
-  public Brand organizationBrandLogo(String organizationBrandLogo) {
+  public Brand organizationBrandLogo(byte[] organizationBrandLogo) {
     this.organizationBrandLogo = organizationBrandLogo;
     return this;
   }
@@ -591,14 +591,14 @@ public class Brand implements Serializable {
    * @return organizationBrandLogo
    **/
   @Schema(description = "")
-  public String getOrganizationBrandLogo() {
+  public byte[] getOrganizationBrandLogo() {
     return organizationBrandLogo;
   }
 
   /**
    * setOrganizationBrandLogo.
    **/
-  public void setOrganizationBrandLogo(String organizationBrandLogo) {
+  public void setOrganizationBrandLogo(byte[] organizationBrandLogo) {
     this.organizationBrandLogo = organizationBrandLogo;
   }
 
@@ -660,7 +660,7 @@ public class Brand implements Serializable {
         Objects.equals(this.links, brand.links) &&
         Objects.equals(this.logoIds, brand.logoIds) &&
         Objects.equals(this.logos, brand.logos) &&
-        Objects.equals(this.organizationBrandLogo, brand.organizationBrandLogo) &&
+        Arrays.equals(this.organizationBrandLogo, brand.organizationBrandLogo) &&
         Objects.equals(this.resources, brand.resources);
   }
 
@@ -669,7 +669,7 @@ public class Brand implements Serializable {
    */
   @Override
   public int hashCode() {
-    return Objects.hash(brandCompany, brandId, brandLanguages, brandName, colors, defaultBrandLanguage, emailContent, errorDetails, isOrganizationBrand, isOverridingCompanyName, isSendingDefault, isSigningDefault, landingPages, links, logoIds, logos, organizationBrandLogo, resources);
+    return Objects.hash(brandCompany, brandId, brandLanguages, brandName, colors, defaultBrandLanguage, emailContent, errorDetails, isOrganizationBrand, isOverridingCompanyName, isSendingDefault, isSigningDefault, landingPages, links, logoIds, logos, Arrays.hashCode(organizationBrandLogo), resources);
   }
 
 

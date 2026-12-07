@@ -104,6 +104,12 @@ public class AccountUISettings implements Serializable {
   @JsonProperty("hideUseATemplateMetadata")
   private SettingsMetadata hideUseATemplateMetadata = null;
 
+  @JsonProperty("isNetworkConfigCustodian")
+  private String isNetworkConfigCustodian = null;
+
+  @JsonProperty("isNetworkConfigCustodianMetadata")
+  private SettingsMetadata isNetworkConfigCustodianMetadata = null;
+
   @JsonProperty("orderBasedRecipientIdGeneration")
   private String orderBasedRecipientIdGeneration = null;
 
@@ -886,6 +892,60 @@ public class AccountUISettings implements Serializable {
 
 
   /**
+   * isNetworkConfigCustodian.
+   *
+   * @return AccountUISettings
+   **/
+  public AccountUISettings isNetworkConfigCustodian(String isNetworkConfigCustodian) {
+    this.isNetworkConfigCustodian = isNetworkConfigCustodian;
+    return this;
+  }
+
+  /**
+   * .
+   * @return isNetworkConfigCustodian
+   **/
+  @Schema(description = "")
+  public String getIsNetworkConfigCustodian() {
+    return isNetworkConfigCustodian;
+  }
+
+  /**
+   * setIsNetworkConfigCustodian.
+   **/
+  public void setIsNetworkConfigCustodian(String isNetworkConfigCustodian) {
+    this.isNetworkConfigCustodian = isNetworkConfigCustodian;
+  }
+
+
+  /**
+   * isNetworkConfigCustodianMetadata.
+   *
+   * @return AccountUISettings
+   **/
+  public AccountUISettings isNetworkConfigCustodianMetadata(SettingsMetadata isNetworkConfigCustodianMetadata) {
+    this.isNetworkConfigCustodianMetadata = isNetworkConfigCustodianMetadata;
+    return this;
+  }
+
+  /**
+   * .
+   * @return isNetworkConfigCustodianMetadata
+   **/
+  @Schema(description = "")
+  public SettingsMetadata getIsNetworkConfigCustodianMetadata() {
+    return isNetworkConfigCustodianMetadata;
+  }
+
+  /**
+   * setIsNetworkConfigCustodianMetadata.
+   **/
+  public void setIsNetworkConfigCustodianMetadata(SettingsMetadata isNetworkConfigCustodianMetadata) {
+    this.isNetworkConfigCustodianMetadata = isNetworkConfigCustodianMetadata;
+  }
+
+
+  /**
    * orderBasedRecipientIdGeneration.
    *
    * @return AccountUISettings
@@ -1143,6 +1203,8 @@ public class AccountUISettings implements Serializable {
         Objects.equals(this.hideUseATemplateInPrepare, accountUISettings.hideUseATemplateInPrepare) &&
         Objects.equals(this.hideUseATemplateInPrepareMetadata, accountUISettings.hideUseATemplateInPrepareMetadata) &&
         Objects.equals(this.hideUseATemplateMetadata, accountUISettings.hideUseATemplateMetadata) &&
+        Objects.equals(this.isNetworkConfigCustodian, accountUISettings.isNetworkConfigCustodian) &&
+        Objects.equals(this.isNetworkConfigCustodianMetadata, accountUISettings.isNetworkConfigCustodianMetadata) &&
         Objects.equals(this.orderBasedRecipientIdGeneration, accountUISettings.orderBasedRecipientIdGeneration) &&
         Objects.equals(this.orderBasedRecipientIdGenerationMetadata, accountUISettings.orderBasedRecipientIdGenerationMetadata) &&
         Objects.equals(this.removeEnvelopeForwarding, accountUISettings.removeEnvelopeForwarding) &&
@@ -1158,7 +1220,7 @@ public class AccountUISettings implements Serializable {
    */
   @Override
   public int hashCode() {
-    return Objects.hash(adminMessage, allowUsersToEditSharedAccess, allowUsersToEditSharedAccessMetadata, askAnAdmin, clickwrapSchemaVersion, clickwrapSchemaVersionMetadata, disableWebAppAccess, disableWebAppAccessMetadata, enableAdminMessage, enableAdminMessageMetadata, enableEasySignCanUseMultiTemplateApply, enableEasySignCanUseMultiTemplateApplyMetadata, enableEasySignTemplateUpload, enableEasySignTemplateUploadMetadata, enableEnvelopeCopyWithData, enableEnvelopeCopyWithDataMetadata, enableEnvelopeTypes, enableEnvelopeTypesMetadata, enableLegacySendflowLink, enableLegacySendflowLinkMetadata, hasExternalLinkedAccounts, hasExternalLinkedAccountsMetadata, hideSendAnEnvelope, hideSendAnEnvelopeMetadata, hideUseATemplate, hideUseATemplateInPrepare, hideUseATemplateInPrepareMetadata, hideUseATemplateMetadata, orderBasedRecipientIdGeneration, orderBasedRecipientIdGenerationMetadata, removeEnvelopeForwarding, removeEnvelopeForwardingMetadata, shouldRedactAccessCode, shouldRedactAccessCodeMetadata, uploadNewImageToSignOrInitial, uploadNewImageToSignOrInitialMetadata);
+    return Objects.hash(adminMessage, allowUsersToEditSharedAccess, allowUsersToEditSharedAccessMetadata, askAnAdmin, clickwrapSchemaVersion, clickwrapSchemaVersionMetadata, disableWebAppAccess, disableWebAppAccessMetadata, enableAdminMessage, enableAdminMessageMetadata, enableEasySignCanUseMultiTemplateApply, enableEasySignCanUseMultiTemplateApplyMetadata, enableEasySignTemplateUpload, enableEasySignTemplateUploadMetadata, enableEnvelopeCopyWithData, enableEnvelopeCopyWithDataMetadata, enableEnvelopeTypes, enableEnvelopeTypesMetadata, enableLegacySendflowLink, enableLegacySendflowLinkMetadata, hasExternalLinkedAccounts, hasExternalLinkedAccountsMetadata, hideSendAnEnvelope, hideSendAnEnvelopeMetadata, hideUseATemplate, hideUseATemplateInPrepare, hideUseATemplateInPrepareMetadata, hideUseATemplateMetadata, isNetworkConfigCustodian, isNetworkConfigCustodianMetadata, orderBasedRecipientIdGeneration, orderBasedRecipientIdGenerationMetadata, removeEnvelopeForwarding, removeEnvelopeForwardingMetadata, shouldRedactAccessCode, shouldRedactAccessCodeMetadata, uploadNewImageToSignOrInitial, uploadNewImageToSignOrInitialMetadata);
   }
 
 
@@ -1198,6 +1260,8 @@ public class AccountUISettings implements Serializable {
     sb.append("    hideUseATemplateInPrepare: ").append(toIndentedString(hideUseATemplateInPrepare)).append("\n");
     sb.append("    hideUseATemplateInPrepareMetadata: ").append(toIndentedString(hideUseATemplateInPrepareMetadata)).append("\n");
     sb.append("    hideUseATemplateMetadata: ").append(toIndentedString(hideUseATemplateMetadata)).append("\n");
+    sb.append("    isNetworkConfigCustodian: ").append(toIndentedString(isNetworkConfigCustodian)).append("\n");
+    sb.append("    isNetworkConfigCustodianMetadata: ").append(toIndentedString(isNetworkConfigCustodianMetadata)).append("\n");
     sb.append("    orderBasedRecipientIdGeneration: ").append(toIndentedString(orderBasedRecipientIdGeneration)).append("\n");
     sb.append("    orderBasedRecipientIdGenerationMetadata: ").append(toIndentedString(orderBasedRecipientIdGenerationMetadata)).append("\n");
     sb.append("    removeEnvelopeForwarding: ").append(toIndentedString(removeEnvelopeForwarding)).append("\n");

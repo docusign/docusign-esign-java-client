@@ -1773,134 +1773,6 @@ public class TemplatesApi {
     EnvelopeTemplate localVarResponse = apiClient.invokeAPI(localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarFormParams, localVarAccept, localVarContentType, localVarAuthNames, localVarReturnType);
     return new ApiResponse<EnvelopeTemplate>(apiClient.getStatusCode(), apiClient.getResponseHeaders(), localVarResponse);
   }
-
-  /**
-   * Gets completion rate for the template.
-   * 
-   * @param accountId The external account number (int) or account ID Guid. (required)
-   * @param templateId The ID of the template being accessed. (required)
-   * @return TemplateCompletionRateResponse
-   * @throws ApiException if fails to make API call
-   */
-  public TemplateCompletionRateResponse getCompletionRateForTemplate(String accountId, String templateId) throws ApiException {
-    ApiResponse<TemplateCompletionRateResponse> localVarResponse = getCompletionRateForTemplateWithHttpInfo(accountId, templateId);
-    return localVarResponse.getData();
-  }
-
-  /**
-   * Gets completion rate for the template
-   * 
-   * @param accountId The external account number (int) or account ID Guid. (required)
-   * @param templateId The ID of the template being accessed. (required)
-   * @return TemplateCompletionRateResponse
-   * @throws ApiException if fails to make API call
-   */
-  public ApiResponse<TemplateCompletionRateResponse > getCompletionRateForTemplateWithHttpInfo(String accountId, String templateId) throws ApiException {
-    Object localVarPostBody = "{}";
-    
-    // verify the required parameter 'accountId' is set
-    if (accountId == null) {
-      throw new ApiException(400, "Missing the required parameter 'accountId' when calling getCompletionRateForTemplate");
-    }
-    
-    // verify the required parameter 'templateId' is set
-    if (templateId == null) {
-      throw new ApiException(400, "Missing the required parameter 'templateId' when calling getCompletionRateForTemplate");
-    }
-    
-    // create path and map variables
-    String localVarPath = "/v2.1/accounts/{accountId}/templates/{templateId}/insights/completionRate"
-      .replaceAll("\\{" + "accountId" + "\\}", apiClient.escapeString(accountId.toString()))
-      .replaceAll("\\{" + "templateId" + "\\}", apiClient.escapeString(templateId.toString()));
-
-    // query params
-    java.util.List<Pair> localVarQueryParams = new java.util.ArrayList<Pair>();
-    java.util.List<Pair> localVarCollectionQueryParams = new java.util.ArrayList<Pair>();
-    java.util.Map<String, String> localVarHeaderParams = new java.util.HashMap<String, String>();
-    java.util.Map<String, Object> localVarFormParams = new java.util.HashMap<String, Object>();
-
-    
-
-    
-
-    
-
-    final String[] localVarAccepts = {
-      "application/json"
-    };
-    final String localVarAccept = apiClient.selectHeaderAccept(localVarAccepts);
-
-    final String[] localVarContentTypes = {
-      
-    };
-    final String localVarContentType = apiClient.selectHeaderContentType(localVarContentTypes);
-
-    String[] localVarAuthNames = new String[] { "docusignAccessCode" };
-    
-    GenericType<TemplateCompletionRateResponse> localVarReturnType = new GenericType<TemplateCompletionRateResponse>() {};
-    TemplateCompletionRateResponse localVarResponse = apiClient.invokeAPI(localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarFormParams, localVarAccept, localVarContentType, localVarAuthNames, localVarReturnType);
-    return new ApiResponse<TemplateCompletionRateResponse>(apiClient.getStatusCode(), apiClient.getResponseHeaders(), localVarResponse);
-  }
-
-  /**
-   * Gets completion rate for the user.
-   * 
-   * @param accountId The external account number (int) or account ID Guid. (required)
-   * @return UserCompletionRateResponse
-   * @throws ApiException if fails to make API call
-   */
-  public UserCompletionRateResponse getCompletionRateForTemplateOwner(String accountId) throws ApiException {
-    ApiResponse<UserCompletionRateResponse> localVarResponse = getCompletionRateForTemplateOwnerWithHttpInfo(accountId);
-    return localVarResponse.getData();
-  }
-
-  /**
-   * Gets completion rate for the user
-   * 
-   * @param accountId The external account number (int) or account ID Guid. (required)
-   * @return UserCompletionRateResponse
-   * @throws ApiException if fails to make API call
-   */
-  public ApiResponse<UserCompletionRateResponse > getCompletionRateForTemplateOwnerWithHttpInfo(String accountId) throws ApiException {
-    Object localVarPostBody = "{}";
-    
-    // verify the required parameter 'accountId' is set
-    if (accountId == null) {
-      throw new ApiException(400, "Missing the required parameter 'accountId' when calling getCompletionRateForTemplateOwner");
-    }
-    
-    // create path and map variables
-    String localVarPath = "/v2.1/accounts/{accountId}/templates/insights/completionRate"
-      .replaceAll("\\{" + "accountId" + "\\}", apiClient.escapeString(accountId.toString()));
-
-    // query params
-    java.util.List<Pair> localVarQueryParams = new java.util.ArrayList<Pair>();
-    java.util.List<Pair> localVarCollectionQueryParams = new java.util.ArrayList<Pair>();
-    java.util.Map<String, String> localVarHeaderParams = new java.util.HashMap<String, String>();
-    java.util.Map<String, Object> localVarFormParams = new java.util.HashMap<String, Object>();
-
-    
-
-    
-
-    
-
-    final String[] localVarAccepts = {
-      "application/json"
-    };
-    final String localVarAccept = apiClient.selectHeaderAccept(localVarAccepts);
-
-    final String[] localVarContentTypes = {
-      
-    };
-    final String localVarContentType = apiClient.selectHeaderContentType(localVarContentTypes);
-
-    String[] localVarAuthNames = new String[] { "docusignAccessCode" };
-    
-    GenericType<UserCompletionRateResponse> localVarReturnType = new GenericType<UserCompletionRateResponse>() {};
-    UserCompletionRateResponse localVarResponse = apiClient.invokeAPI(localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarFormParams, localVarAccept, localVarContentType, localVarAuthNames, localVarReturnType);
-    return new ApiResponse<UserCompletionRateResponse>(apiClient.getStatusCode(), apiClient.getResponseHeaders(), localVarResponse);
-  }
   /// <summary>
   /// Gets PDF documents from a template. Retrieves one or more PDF documents from the specified template.  You can specify the ID of the document to retrieve or can specify &#x60;combined&#x60; to retrieve all documents in the template as one pdf.
   /// </summary>
@@ -2072,6 +1944,7 @@ public class TemplatesApi {
   private String dpi = null;
   private String maxHeight = null;
   private String maxWidth = null;
+  private String preferSvg = null;
   private String showChanges = null;
   
  /**
@@ -2120,6 +1993,22 @@ public class TemplatesApi {
   */
   public String getMaxWidth() {
     return this.maxWidth;
+  }
+  
+ /**
+  * setPreferSvg method.
+  */
+  public void setPreferSvg(String preferSvg) {
+    this.preferSvg = preferSvg;
+  }
+
+ /**
+  * getPreferSvg method.
+  *
+  * @return String
+  */
+  public String getPreferSvg() {
+    return this.preferSvg;
   }
   
  /**
@@ -2221,6 +2110,8 @@ public class TemplatesApi {
       localVarQueryParams.addAll(apiClient.parameterToPair("max_height", options.maxHeight));
     }if (options != null) {
       localVarQueryParams.addAll(apiClient.parameterToPair("max_width", options.maxWidth));
+    }if (options != null) {
+      localVarQueryParams.addAll(apiClient.parameterToPair("prefer_svg", options.preferSvg));
     }if (options != null) {
       localVarQueryParams.addAll(apiClient.parameterToPair("show_changes", options.showChanges));
     }
@@ -2600,6 +2491,7 @@ public class TemplatesApi {
   private String maxHeight = null;
   private String maxWidth = null;
   private String nocache = null;
+  private String preferSvg = null;
   private String showChanges = null;
   private String startPosition = null;
   
@@ -2681,6 +2573,22 @@ public class TemplatesApi {
   */
   public String getNocache() {
     return this.nocache;
+  }
+  
+ /**
+  * setPreferSvg method.
+  */
+  public void setPreferSvg(String preferSvg) {
+    this.preferSvg = preferSvg;
+  }
+
+ /**
+  * getPreferSvg method.
+  *
+  * @return String
+  */
+  public String getPreferSvg() {
+    return this.preferSvg;
   }
   
  /**
@@ -2793,6 +2701,8 @@ public class TemplatesApi {
       localVarQueryParams.addAll(apiClient.parameterToPair("max_width", options.maxWidth));
     }if (options != null) {
       localVarQueryParams.addAll(apiClient.parameterToPair("nocache", options.nocache));
+    }if (options != null) {
+      localVarQueryParams.addAll(apiClient.parameterToPair("prefer_svg", options.preferSvg));
     }if (options != null) {
       localVarQueryParams.addAll(apiClient.parameterToPair("show_changes", options.showChanges));
     }if (options != null) {

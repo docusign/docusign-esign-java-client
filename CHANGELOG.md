@@ -1,6 +1,11 @@
 # DocuSign Java Client Changelog
 See [DocuSign Support Center](https://support.docusign.com/en/releasenotes/) for Product Release Notes.
 
+## [v7.0.0] - eSignature API v2.1-26.4.00.01 - 2026-12-03
+### Changed
+- Added support for version v2.1-26.4.00.01 of the DocuSign ESignature API.
+- Updated the SDK release version.
+
 ## [v6.9.0] - eSignature API v2.1-26.3.01.02 - 2026-09-30
 ### Changed
 - Added support for version v2.1-26.3.01.02 of the DocuSign ESignature API.

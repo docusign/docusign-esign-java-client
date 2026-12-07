@@ -220,6 +220,12 @@ public class AccountRoleSettings implements Serializable {
   @JsonProperty("canSendEnvelopesViaSMSMetadata")
   private SettingsMetadata canSendEnvelopesViaSMSMetadata = null;
 
+  @JsonProperty("canViewTrustRecords")
+  private String canViewTrustRecords = null;
+
+  @JsonProperty("canViewTrustRecordsMetadata")
+  private SettingsMetadata canViewTrustRecordsMetadata = null;
+
   @JsonProperty("disableDocumentUpload")
   private String disableDocumentUpload = null;
 
@@ -2136,6 +2142,60 @@ public class AccountRoleSettings implements Serializable {
 
 
   /**
+   * canViewTrustRecords.
+   *
+   * @return AccountRoleSettings
+   **/
+  public AccountRoleSettings canViewTrustRecords(String canViewTrustRecords) {
+    this.canViewTrustRecords = canViewTrustRecords;
+    return this;
+  }
+
+  /**
+   * .
+   * @return canViewTrustRecords
+   **/
+  @Schema(description = "")
+  public String getCanViewTrustRecords() {
+    return canViewTrustRecords;
+  }
+
+  /**
+   * setCanViewTrustRecords.
+   **/
+  public void setCanViewTrustRecords(String canViewTrustRecords) {
+    this.canViewTrustRecords = canViewTrustRecords;
+  }
+
+
+  /**
+   * canViewTrustRecordsMetadata.
+   *
+   * @return AccountRoleSettings
+   **/
+  public AccountRoleSettings canViewTrustRecordsMetadata(SettingsMetadata canViewTrustRecordsMetadata) {
+    this.canViewTrustRecordsMetadata = canViewTrustRecordsMetadata;
+    return this;
+  }
+
+  /**
+   * .
+   * @return canViewTrustRecordsMetadata
+   **/
+  @Schema(description = "")
+  public SettingsMetadata getCanViewTrustRecordsMetadata() {
+    return canViewTrustRecordsMetadata;
+  }
+
+  /**
+   * setCanViewTrustRecordsMetadata.
+   **/
+  public void setCanViewTrustRecordsMetadata(SettingsMetadata canViewTrustRecordsMetadata) {
+    this.canViewTrustRecordsMetadata = canViewTrustRecordsMetadata;
+  }
+
+
+  /**
    * disableDocumentUpload.
    *
    * @return AccountRoleSettings
@@ -3161,6 +3221,8 @@ public class AccountRoleSettings implements Serializable {
         Objects.equals(this.canManageAgreementDeskRequestSettingMetadata, accountRoleSettings.canManageAgreementDeskRequestSettingMetadata) &&
         Objects.equals(this.canSendEnvelopesViaSMS, accountRoleSettings.canSendEnvelopesViaSMS) &&
         Objects.equals(this.canSendEnvelopesViaSMSMetadata, accountRoleSettings.canSendEnvelopesViaSMSMetadata) &&
+        Objects.equals(this.canViewTrustRecords, accountRoleSettings.canViewTrustRecords) &&
+        Objects.equals(this.canViewTrustRecordsMetadata, accountRoleSettings.canViewTrustRecordsMetadata) &&
         Objects.equals(this.disableDocumentUpload, accountRoleSettings.disableDocumentUpload) &&
         Objects.equals(this.disableDocumentUploadMetadata, accountRoleSettings.disableDocumentUploadMetadata) &&
         Objects.equals(this.disableOtherActions, accountRoleSettings.disableOtherActions) &&
@@ -3203,7 +3265,7 @@ public class AccountRoleSettings implements Serializable {
    */
   @Override
   public int hashCode() {
-    return Objects.hash(accountAgreementsAccessType, accountAgreementsAccessTypeMetadata, accountManagementGranular, allowAccountManagement, allowAccountManagementMetadata, allowApiAccess, allowApiAccessMetadata, allowApiAccessToAccount, allowApiAccessToAccountMetadata, allowApiSendingOnBehalfOfOthers, allowApiSendingOnBehalfOfOthersMetadata, allowApiSequentialSigning, allowApiSequentialSigningMetadata, allowAutoTagging, allowAutoTaggingMetadata, allowBulkSending, allowBulkSendingMetadata, allowDocuSignDesktopClient, allowDocuSignDesktopClientMetadata, allowedAddressBookAccess, allowedAddressBookAccessMetadata, allowedClickwrapsAccess, allowedClickwrapsAccessMetadata, allowedDocumentTemplateLibraryAccess, allowedDocumentTemplateLibraryAccessMetadata, allowedOrchestrationAccess, allowedOrchestrationAccessMetadata, allowedTemplateAccess, allowedTemplateAccessMetadata, allowedToBeEnvelopeTransferRecipient, allowedToBeEnvelopeTransferRecipientMetadata, allowEnvelopeSending, allowEnvelopeSendingMetadata, allowESealRecipients, allowESealRecipientsMetadata, allowPowerFormsAdminToAccessAllPowerFormEnvelopes, allowPowerFormsAdminToAccessAllPowerFormEnvelopesMetadata, allowSendersToSetRecipientEmailLanguage, allowSendersToSetRecipientEmailLanguageMetadata, allowSignerAttachments, allowSignerAttachmentsMetadata, allowSupplementalDocuments, allowSupplementalDocumentsMetadata, allowTaggingInSendAndCorrect, allowTaggingInSendAndCorrectMetadata, allowTransactions, allowTransactionsMetadata, allowVaulting, allowVaultingMetadata, allowWetSigningOverride, allowWetSigningOverrideMetadata, canBulkUploadAgreements, canBulkUploadAgreementsMetadata, canCreateTransaction, canCreateTransactionMetadata, canCreateWorkspaces, canCreateWorkspacesMetadata, canDeleteDocumentsInTransaction, canDeleteDocumentsInTransactionMetadata, canDeleteTransaction, canDeleteTransactionMetadata, canManageAgreementDeskRequest, canManageAgreementDeskRequestMetadata, canManageAgreementDeskRequestSetting, canManageAgreementDeskRequestSettingMetadata, canSendEnvelopesViaSMS, canSendEnvelopesViaSMSMetadata, disableDocumentUpload, disableDocumentUploadMetadata, disableOtherActions, disableOtherActionsMetadata, enableApiRequestLogging, enableApiRequestLoggingMetadata, enableKeyTermsSuggestionsByDocumentType, enableKeyTermsSuggestionsByDocumentTypeMetadata, enableRecipientViewingNotifications, enableRecipientViewingNotificationsMetadata, enableSequentialSigningInterface, enableSequentialSigningInterfaceMetadata, enableTransactionPointIntegration, enableTransactionPointIntegrationMetadata, playbookAccess, playbookAccessMetadata, powerFormRole, powerFormRoleMetadata, receiveCompletedSelfSignedDocumentsAsEmailLinks, receiveCompletedSelfSignedDocumentsAsEmailLinksMetadata, signingUiVersionMetadata, supplementalDocumentsMustAccept, supplementalDocumentsMustAcceptMetadata, supplementalDocumentsMustRead, supplementalDocumentsMustReadMetadata, supplementalDocumentsMustView, supplementalDocumentsMustViewMetadata, useNewDocuSignExperienceInterface, useNewDocuSignExperienceInterfaceMetadata, useNewSendingInterface, useNewSendingInterfaceMetadata, vaultingMode, vaultingModeMetadata, webForms, webFormsMetadata);
+    return Objects.hash(accountAgreementsAccessType, accountAgreementsAccessTypeMetadata, accountManagementGranular, allowAccountManagement, allowAccountManagementMetadata, allowApiAccess, allowApiAccessMetadata, allowApiAccessToAccount, allowApiAccessToAccountMetadata, allowApiSendingOnBehalfOfOthers, allowApiSendingOnBehalfOfOthersMetadata, allowApiSequentialSigning, allowApiSequentialSigningMetadata, allowAutoTagging, allowAutoTaggingMetadata, allowBulkSending, allowBulkSendingMetadata, allowDocuSignDesktopClient, allowDocuSignDesktopClientMetadata, allowedAddressBookAccess, allowedAddressBookAccessMetadata, allowedClickwrapsAccess, allowedClickwrapsAccessMetadata, allowedDocumentTemplateLibraryAccess, allowedDocumentTemplateLibraryAccessMetadata, allowedOrchestrationAccess, allowedOrchestrationAccessMetadata, allowedTemplateAccess, allowedTemplateAccessMetadata, allowedToBeEnvelopeTransferRecipient, allowedToBeEnvelopeTransferRecipientMetadata, allowEnvelopeSending, allowEnvelopeSendingMetadata, allowESealRecipients, allowESealRecipientsMetadata, allowPowerFormsAdminToAccessAllPowerFormEnvelopes, allowPowerFormsAdminToAccessAllPowerFormEnvelopesMetadata, allowSendersToSetRecipientEmailLanguage, allowSendersToSetRecipientEmailLanguageMetadata, allowSignerAttachments, allowSignerAttachmentsMetadata, allowSupplementalDocuments, allowSupplementalDocumentsMetadata, allowTaggingInSendAndCorrect, allowTaggingInSendAndCorrectMetadata, allowTransactions, allowTransactionsMetadata, allowVaulting, allowVaultingMetadata, allowWetSigningOverride, allowWetSigningOverrideMetadata, canBulkUploadAgreements, canBulkUploadAgreementsMetadata, canCreateTransaction, canCreateTransactionMetadata, canCreateWorkspaces, canCreateWorkspacesMetadata, canDeleteDocumentsInTransaction, canDeleteDocumentsInTransactionMetadata, canDeleteTransaction, canDeleteTransactionMetadata, canManageAgreementDeskRequest, canManageAgreementDeskRequestMetadata, canManageAgreementDeskRequestSetting, canManageAgreementDeskRequestSettingMetadata, canSendEnvelopesViaSMS, canSendEnvelopesViaSMSMetadata, canViewTrustRecords, canViewTrustRecordsMetadata, disableDocumentUpload, disableDocumentUploadMetadata, disableOtherActions, disableOtherActionsMetadata, enableApiRequestLogging, enableApiRequestLoggingMetadata, enableKeyTermsSuggestionsByDocumentType, enableKeyTermsSuggestionsByDocumentTypeMetadata, enableRecipientViewingNotifications, enableRecipientViewingNotificationsMetadata, enableSequentialSigningInterface, enableSequentialSigningInterfaceMetadata, enableTransactionPointIntegration, enableTransactionPointIntegrationMetadata, playbookAccess, playbookAccessMetadata, powerFormRole, powerFormRoleMetadata, receiveCompletedSelfSignedDocumentsAsEmailLinks, receiveCompletedSelfSignedDocumentsAsEmailLinksMetadata, signingUiVersionMetadata, supplementalDocumentsMustAccept, supplementalDocumentsMustAcceptMetadata, supplementalDocumentsMustRead, supplementalDocumentsMustReadMetadata, supplementalDocumentsMustView, supplementalDocumentsMustViewMetadata, useNewDocuSignExperienceInterface, useNewDocuSignExperienceInterfaceMetadata, useNewSendingInterface, useNewSendingInterfaceMetadata, vaultingMode, vaultingModeMetadata, webForms, webFormsMetadata);
   }
 
 
@@ -3282,6 +3344,8 @@ public class AccountRoleSettings implements Serializable {
     sb.append("    canManageAgreementDeskRequestSettingMetadata: ").append(toIndentedString(canManageAgreementDeskRequestSettingMetadata)).append("\n");
     sb.append("    canSendEnvelopesViaSMS: ").append(toIndentedString(canSendEnvelopesViaSMS)).append("\n");
     sb.append("    canSendEnvelopesViaSMSMetadata: ").append(toIndentedString(canSendEnvelopesViaSMSMetadata)).append("\n");
+    sb.append("    canViewTrustRecords: ").append(toIndentedString(canViewTrustRecords)).append("\n");
+    sb.append("    canViewTrustRecordsMetadata: ").append(toIndentedString(canViewTrustRecordsMetadata)).append("\n");
     sb.append("    disableDocumentUpload: ").append(toIndentedString(disableDocumentUpload)).append("\n");
     sb.append("    disableDocumentUploadMetadata: ").append(toIndentedString(disableDocumentUploadMetadata)).append("\n");
     sb.append("    disableOtherActions: ").append(toIndentedString(disableOtherActions)).append("\n");
